@@ -1,0 +1,2 @@
+# NAUGHTYSYNTAXAI
+Masterful
